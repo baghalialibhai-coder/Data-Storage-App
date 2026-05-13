@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "336204418392",
+    "project_id": "datakeeper-707d1",
+    "storage_bucket": "datakeeper-707d1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:336204418392:android:121e29501964b7b407e92d",
+        "android_client_info": {
+          "package_name": "com.baghiTech.datakeeper"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "336204418392-c1t6h0mq64cas14pb89ieo2mfbda7tre.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.baghiTech.datakeeper",
+            "certificate_hash": "53ca80a68a93506416631c1e25af45ca35ac932a"
+          }
+        },
+        {
+          "client_id": "336204418392-ptv8ev5u6o9ea4iv8ctumdj4t33rm146.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBCBAVUw0cil-9nJ-sW0YneoaAZgz-QW38"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "336204418392-ptv8ev5u6o9ea4iv8ctumdj4t33rm146.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "336204418392-29rno68m1ugj9bg5f9nchmtj4e1bfv7i.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.baghiTech.datakeeper"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
